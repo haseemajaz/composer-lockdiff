@@ -1,0 +1,17 @@
+{
+  "name": "composer-lockdiff",
+  "version": "1.0.0",
+  "description": "Compare two composer.lock files and flag supply-chain-relevant changes. Offline, zero dependencies.",
+  "type": "module",
+  "bin": { "composer-lockdiff": "bin/composer-lockdiff.js" },
+  "exports": "./src/index.js",
+  "files": ["bin", "src"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=22" },
+  "keywords": ["composer", "composer.lock", "php", "supply-chain", "lockfile", "security", "ci"],
+  "author": "Vinay Kumar",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/vinay-tr/composer-lockdiff.git" },
+  "bugs": "https://github.com/vinay-tr/composer-lockdiff/issues",
+  "homepage": "https://github.com/vinay-tr/composer-lockdiff#readme"
+}
